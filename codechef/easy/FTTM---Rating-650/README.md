@@ -66,7 +66,7 @@ Therefore, the answer is `NO`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-24T16:23:07.260Z  
+**Submitted:** 2026-12-01T17:27:06.155Z  
 
 ```py
 # cook your dish here
