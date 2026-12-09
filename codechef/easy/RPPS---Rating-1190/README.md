@@ -72,7 +72,7 @@ Therefore, the answer is  **1**.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T18:02:25.429Z  
+**Submitted:** 2026-12-09T15:59:38.311Z  
 
 ```py
 # cook your dish here
